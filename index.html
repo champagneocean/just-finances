@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Just Finances — Protege a tu familia y construye patrimonio</title>
+  <meta name="description" content="Asesoría financiera para familias hispanas en EE.UU. Protege a los tuyos y haz crecer tu dinero con estrategias IUL. Primera consulta sin costo." />
+
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/img/favicon-iphone.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="header__brand" aria-label="Just Finances">
+        <img src="assets/img/logo-white.png" alt="Just Finances" class="header__logo" />
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#solucion" data-i18n="nav.solution">La solución</a>
+        <a href="#proceso" data-i18n="nav.process">Cómo funciona</a>
+        <a href="#equipo" data-i18n="nav.team">Tu asesor</a>
+        <a href="#testimonios" data-i18n="nav.testimonials">Testimonios</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Cambiar idioma">
+          <span class="lang-toggle__opt is-active" data-lang="es">ES</span>
+          <span class="lang-toggle__sep">/</span>
+          <span class="lang-toggle__opt" data-lang="en">EN</span>
+        </button>
+        <a href="#contacto" class="btn btn--primary btn--sm" data-i18n="nav.cta">Agenda tu cita</a>
+        <button class="nav-burger" id="navBurger" aria-label="Menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <span class="eyebrow eyebrow--light" data-i18n="hero.eyebrow">Asesoría financiera en EE.UU.</span>
+          <h1 class="hero__title">
+            <span data-i18n="hero.title.pre">Protege a tu familia y construye el </span><span class="hl display" data-i18n="hero.title.hl">futuro</span><span data-i18n="hero.title.post"> que mereces</span>
+          </h1>
+          <p class="hero__subtitle" data-i18n="hero.subtitle">
+            Te ayudamos a proteger a los tuyos, crear patrimonio y acceder a beneficios
+            financieros que la mayoría de las personas desconoce en Estados Unidos.
+          </p>
+
+          <ul class="hero__hooks">
+            <li><i class="ic ic-shield"></i><span data-i18n="hero.hook1">Protección para tu familia</span></li>
+            <li><i class="ic ic-growth"></i><span data-i18n="hero.hook2">Crecimiento de tu dinero</span></li>
+            <li><i class="ic ic-tax"></i><span data-i18n="hero.hook3">Beneficios libres de impuestos*</span></li>
+            <li><i class="ic ic-target"></i><span data-i18n="hero.hook4">Estrategias a tu medida</span></li>
+          </ul>
+
+          <div class="hero__cta">
+            <a href="#contacto" class="btn btn--primary btn--lg" data-i18n="hero.cta">Agenda una asesoría sin costo</a>
+          </div>
+
+          <p class="hero__micro" data-i18n="hero.micro">Sin compromiso · Primera consulta 100% gratis · Atención en español e inglés</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STATS / CONFIANZA ===== -->
+    <section class="stats" id="confianza">
+      <div class="container stats__grid reveal">
+        <div class="statbox"><span class="statbox__num display" data-count="100" data-suffix="%">0%</span><span class="statbox__label" data-i18n="stats.s1">Primera asesoría gratis</span></div>
+        <div class="statbox"><span class="statbox__num display" data-count="500" data-prefix="+">0</span><span class="statbox__label" data-i18n="stats.s2">Familias asesoradas</span></div>
+        <div class="statbox"><span class="statbox__num display" data-count="10" data-prefix="+">0</span><span class="statbox__label" data-i18n="stats.s3">Años de experiencia</span></div>
+        <div class="statbox"><span class="statbox__num display" data-count="24" data-suffix="h">0h</span><span class="statbox__label" data-i18n="stats.s4">Respuesta garantizada</span></div>
+      </div>
+      <div class="container">
+        <p class="trust__label" data-i18n="trust.label">Trabajamos con compañías líderes del sector</p>
+        <div class="trust__logos reveal">
+          <span class="trust__logo">Carrier A</span>
+          <span class="trust__logo">Carrier B</span>
+          <span class="trust__logo">Carrier C</span>
+          <span class="trust__logo">Carrier D</span>
+          <span class="trust__logo">Carrier E</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROBLEMA ===== -->
+    <section class="section section--light problem" id="problema">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow" data-i18n="problem.eyebrow">El problema</span>
+          <h2 class="section__title" data-i18n="problem.title">El problema no es cuánto ganas, sino cuánto estás protegiendo</h2>
+        </div>
+
+        <div class="cards cards--3">
+          <article class="card card--pain reveal">
+            <span class="card__icon"><i class="ic ic-family"></i></span>
+            <h3 class="card__title" data-i18n="problem.p1.title">Un solo ingreso</h3>
+            <p data-i18n="problem.p1.text">Muchas familias dependen de un solo ingreso. Si algo inesperado ocurre, los planes financieros pueden desaparecer en cuestión de meses.</p>
+          </article>
+          <article class="card card--pain reveal">
+            <span class="card__icon"><i class="ic ic-down"></i></span>
+            <h3 class="card__title" data-i18n="problem.p2.title">La inflación silenciosa</h3>
+            <p data-i18n="problem.p2.text">La mayoría trabaja toda su vida para ahorrar en cuentas que pierden valor frente a la inflación.</p>
+          </article>
+          <article class="card card--pain reveal">
+            <span class="card__icon"><i class="ic ic-lock"></i></span>
+            <h3 class="card__title" data-i18n="problem.p3.title">Estrategias desconocidas</h3>
+            <p data-i18n="problem.p3.text">Pocos conocen estrategias que permiten proteger a su familia mientras construyen riqueza a largo plazo.</p>
+          </article>
+        </div>
+
+        <p class="problem__hook reveal" data-i18n="problem.hook">
+          No necesitas elegir entre proteger a tu familia o hacer crecer tu dinero.
+          <strong>Puedes hacer ambas cosas.</strong>
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== SOLUCIÓN / IUL ===== -->
+    <section class="section solution" id="solucion">
+      <div class="container solution__grid">
+        <figure class="solution__photo reveal">
+          <img src="assets/img/meeting-2.jpg" alt="Asesoría financiera personalizada" />
+        </figure>
+        <div class="solution__intro reveal">
+          <span class="eyebrow" data-i18n="solution.eyebrow">La solución</span>
+          <h2 class="section__title" data-i18n="solution.title">Una estrategia para proteger hoy y construir mañana</h2>
+          <div class="iul-explain">
+            <h3 data-i18n="solution.iul.q">¿Qué es un IUL?</h3>
+            <p data-i18n="solution.iul.a">Un <strong>Indexed Universal Life (IUL)</strong> combina protección para tus seres queridos con oportunidades de crecimiento vinculadas al mercado, sin estar directamente expuesto a sus pérdidas.</p>
+          </div>
+          <ul class="benefits">
+            <li class="benefit"><i class="ic ic-check"></i><span data-i18n="solution.b1">Protección financiera para tu familia</span></li>
+            <li class="benefit"><i class="ic ic-check"></i><span data-i18n="solution.b2">Acumulación de valor en efectivo</span></li>
+            <li class="benefit"><i class="ic ic-check"></i><span data-i18n="solution.b3">Crecimiento basado en índices del mercado</span></li>
+            <li class="benefit"><i class="ic ic-check"></i><span data-i18n="solution.b4">Ventajas fiscales</span></li>
+            <li class="benefit"><i class="ic ic-check"></i><span data-i18n="solution.b5">Flexibilidad para adaptarse a tus objetivos</span></li>
+          </ul>
+          <a href="#contacto" class="btn btn--primary" data-i18n="solution.cta">Quiero conocer si califico</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROCESO ===== -->
+    <section class="section section--light process" id="proceso">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow" data-i18n="process.eyebrow">Cómo funciona</span>
+          <h2 class="section__title" data-i18n="process.title">Tu estrategia en 3 pasos simples</h2>
+        </div>
+
+        <div class="steps">
+          <div class="step reveal">
+            <span class="step__num display">1</span>
+            <h3 class="step__title" data-i18n="process.s1.title">Agenda tu asesoría</h3>
+            <p data-i18n="process.s1.text">Reserva una llamada sin costo. Escuchamos tu situación y tus objetivos.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step__num display">2</span>
+            <h3 class="step__title" data-i18n="process.s2.title">Diseñamos tu plan</h3>
+            <p data-i18n="process.s2.text">Creamos una estrategia personalizada según tu edad, perfil y metas.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step__num display">3</span>
+            <h3 class="step__title" data-i18n="process.s3.title">Construyes tu futuro</h3>
+            <p data-i18n="process.s3.text">Activas tu estrategia y te acompañamos a largo plazo en cada decisión.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA INTERMEDIO ===== -->
+    <section class="cta-band">
+      <div class="cta-band__bg" aria-hidden="true"></div>
+      <div class="container cta-band__inner reveal">
+        <div class="cta-band__text">
+          <h2 class="cta-band__title" data-i18n="ctaband.title">¿Listo para proteger tu futuro?</h2>
+          <p data-i18n="ctaband.text">Agenda tu asesoría gratuita hoy. Sin compromiso y sin letra pequeña.</p>
+        </div>
+        <a href="#contacto" class="btn btn--white btn--lg" data-i18n="ctaband.cta">Agenda una asesoría sin costo</a>
+      </div>
+    </section>
+
+    <!-- ===== EQUIPO / TU ASESOR ===== -->
+    <section class="section team" id="equipo">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow" data-i18n="team.eyebrow">Tu asesor</span>
+          <h2 class="section__title" data-i18n="team.title">Personas reales, no productos</h2>
+          <p class="section__lead" data-i18n="team.lead">Detrás de cada estrategia hay un equipo cercano que te explica todo con claridad y te acompaña en el camino.</p>
+        </div>
+
+        <div class="team__grid reveal">
+          <article class="member">
+            <div class="member__photo"><img src="assets/img/founder-daniel.jpg" alt="Daniel" /></div>
+            <div class="member__info">
+              <h3 class="member__name" data-i18n="team.m1.name">Daniel</h3>
+              <p class="member__role" data-i18n="team.m1.role">Fundador & Asesor financiero</p>
+              <p class="member__bio" data-i18n="team.m1.bio">Apasionado por la educación financiera. Ayuda a familias a tomar decisiones inteligentes con su dinero.</p>
+            </div>
+          </article>
+          <article class="member">
+            <div class="member__photo"><img src="assets/img/agent-1.jpg" alt="Asesora del equipo" /></div>
+            <div class="member__info">
+              <h3 class="member__name" data-i18n="team.m2.name">Nuestro equipo</h3>
+              <p class="member__role" data-i18n="team.m2.role">Asesores certificados</p>
+              <p class="member__bio" data-i18n="team.m2.bio">Un equipo bilingüe enfocado en explicarte cada paso y diseñar el plan que tu familia necesita.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="team__diffs reveal">
+          <div class="diff"><i class="ic ic-check"></i><span data-i18n="about.d1">Asesoría personalizada</span></div>
+          <div class="diff"><i class="ic ic-check"></i><span data-i18n="about.d2">Educación financiera clara</span></div>
+          <div class="diff"><i class="ic ic-check"></i><span data-i18n="about.d3">Estrategias a cada familia</span></div>
+          <div class="diff"><i class="ic ic-check"></i><span data-i18n="about.d4">Acompañamiento a largo plazo</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIOS ===== -->
+    <section class="section section--light testimonials" id="testimonios">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow" data-i18n="testi.eyebrow">Testimonios</span>
+          <h2 class="section__title" data-i18n="testi.title">Familias que ya están construyendo su futuro</h2>
+        </div>
+        <div class="cards cards--3">
+          <blockquote class="testi reveal">
+            <div class="testi__stars">★★★★★</div>
+            <p data-i18n="testi.t1">"Por fin entendí cómo proteger a mi familia y hacer crecer mis ahorros. Me explicaron todo sin tecnicismos."</p>
+            <footer><span class="avatar">M</span><span><b data-i18n="testi.t1.name">María G.</b><i data-i18n="testi.t1.role">Houston, TX</i></span></footer>
+          </blockquote>
+          <blockquote class="testi reveal">
+            <div class="testi__stars">★★★★★</div>
+            <p data-i18n="testi.t2">"Pensé que esto era solo para gente con mucho dinero. Me demostraron que no. Hoy tengo un plan claro."</p>
+            <footer><span class="avatar">J</span><span><b data-i18n="testi.t2.name">José R.</b><i data-i18n="testi.t2.role">Miami, FL</i></span></footer>
+          </blockquote>
+          <blockquote class="testi reveal">
+            <div class="testi__stars">★★★★★</div>
+            <p data-i18n="testi.t3">"Atención cercana y en español. Me dieron tranquilidad sabiendo que mi familia está protegida."</p>
+            <footer><span class="avatar">C</span><span><b data-i18n="testi.t3.name">Carmen L.</b><i data-i18n="testi.t3.role">Orlando, FL</i></span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section faq" id="faq">
+      <div class="container faq__inner">
+        <div class="section__head reveal">
+          <span class="eyebrow" data-i18n="faq.eyebrow">Preguntas frecuentes</span>
+          <h2 class="section__title" data-i18n="faq.title">Resolvemos tus dudas</h2>
+        </div>
+
+        <div class="accordion reveal">
+          <details class="acc" open>
+            <summary data-i18n="faq.q1">¿Qué es exactamente un IUL?</summary>
+            <div class="acc__body"><p data-i18n="faq.a1">Es un seguro de vida permanente que incluye acumulación de valor en efectivo vinculado a índices financieros.</p></div>
+          </details>
+          <details class="acc">
+            <summary data-i18n="faq.q2">¿Puedo perder dinero cuando cae el mercado?</summary>
+            <div class="acc__body"><p data-i18n="faq.a2">El diseño del IUL busca ofrecer protección frente a pérdidas directas del mercado, aunque las condiciones dependen de cada producto.</p></div>
+          </details>
+          <details class="acc">
+            <summary data-i18n="faq.q3">¿Necesito ser ciudadano estadounidense?</summary>
+            <div class="acc__body"><p data-i18n="faq.a3">No necesariamente.</p></div>
+          </details>
+          <details class="acc">
+            <summary data-i18n="faq.q4">¿Cuánto cuesta?</summary>
+            <div class="acc__body"><p data-i18n="faq.a4">El valor depende de tu edad, objetivos y perfil financiero.</p></div>
+          </details>
+          <details class="acc">
+            <summary data-i18n="faq.q5">¿La asesoría tiene costo?</summary>
+            <div class="acc__body"><p data-i18n="faq.a5">No. La primera consulta es sin costo.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA FINAL + FORM ===== -->
+    <section class="section cta-final" id="contacto">
+      <div class="container cta-final__grid">
+        <div class="cta-final__text reveal">
+          <span class="eyebrow eyebrow--light" data-i18n="contact.eyebrow">Da el primer paso</span>
+          <h2 class="section__title" data-i18n="contact.title">Tu futuro financiero empieza con una conversación</h2>
+          <p data-i18n="contact.subtitle">Agenda tu asesoría sin costo. Sin compromiso, sin letra pequeña. Solo respuestas claras para ti y tu familia.</p>
+          <ul class="cta-final__points">
+            <li><i class="ic ic-check"></i><span data-i18n="contact.point1">Primera consulta 100% gratis</span></li>
+            <li><i class="ic ic-check"></i><span data-i18n="contact.point2">Atención en español e inglés</span></li>
+            <li><i class="ic ic-check"></i><span data-i18n="contact.point3">Respuesta en menos de 24 horas</span></li>
+          </ul>
+        </div>
+
+        <form class="lead-form reveal" id="leadForm" novalidate>
+          <div class="field">
+            <label for="name" data-i18n="form.name">Nombre completo</label>
+            <input type="text" id="name" name="name" required data-i18n-ph="form.name.ph" placeholder="Tu nombre" />
+          </div>
+          <div class="field">
+            <label for="email" data-i18n="form.email">Correo electrónico</label>
+            <input type="email" id="email" name="email" required data-i18n-ph="form.email.ph" placeholder="tu@correo.com" />
+          </div>
+          <div class="field">
+            <label for="phone" data-i18n="form.phone">Teléfono / WhatsApp</label>
+            <input type="tel" id="phone" name="phone" required data-i18n-ph="form.phone.ph" placeholder="+1 ..." />
+          </div>
+          <div class="field">
+            <label for="time" data-i18n="form.time">Mejor horario para contactarte</label>
+            <select id="time" name="time">
+              <option value="morning" data-i18n="form.time.morning">Mañana</option>
+              <option value="afternoon" data-i18n="form.time.afternoon">Tarde</option>
+              <option value="evening" data-i18n="form.time.evening">Noche</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg btn--block" data-i18n="form.submit">Agendar mi asesoría gratis</button>
+          <p class="lead-form__legal" data-i18n="form.legal">Al enviar aceptas ser contactado por el equipo de Just Finances. Tus datos están seguros.</p>
+          <p class="lead-form__success" id="formSuccess" data-i18n="form.success" hidden>¡Gracias! Te contactaremos muy pronto. 🎉</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/img/logo-white.png" alt="Just Finances" class="footer__logo" />
+        <p data-i18n="footer.tagline">Estrategias financieras inteligentes para familias en Estados Unidos.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#solucion" data-i18n="nav.solution">La solución</a>
+        <a href="#equipo" data-i18n="nav.team">Tu asesor</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="#contacto" data-i18n="nav.cta">Agenda tu cita</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year"></span> Just Finances. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+      <p class="footer__disclaimer" data-i18n="footer.disclaimer">* Los beneficios fiscales y la protección frente a pérdidas dependen de cada producto y situación. Esta web es informativa y no constituye asesoría fiscal o legal.</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
